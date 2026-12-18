@@ -1,0 +1,10 @@
+/vendor/
+/uploads/*
+!/uploads/.gitkeep
+/includes/db.php
+/.vscode/
+*.log
+error_log
+/docs/dokumentasi_internal.md
+/docs/arsitektur_dan_analisis_sistem.md
+/docs/Template Nota Surya Pustaka.xlsx
